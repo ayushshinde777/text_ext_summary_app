@@ -1,0 +1,11 @@
+Flask==3.1.2
+pdfplumber==0.11.7
+python-docx==0.8.11
+pandas==2.1.1
+Pillow==11.3.0
+pytesseract==0.3.13
+python-pptx==1.0.2
+transformers==4.56.1
+torch==2.1.0
+openpyxl==3.1.2
+gunicorn==22.1.0
